@@ -28,6 +28,11 @@ class ExampleRobolectricTest {
   @Test
   fun `pinned login persists across repository instances and clears on logout`() = kotlinx.coroutines.runBlocking {
     val context = ApplicationProvider.getApplicationContext<Context>()
+    context.getSharedPreferences("mikrotik_pinned_auth", Context.MODE_PRIVATE)
+      .edit()
+      .clear()
+      .commit()
+    context.deleteDatabase("mikrotik_manager.db")
     val repo1 = com.example.network.MikroTikRepository(context)
     val testPassword = java.util.UUID.randomUUID().toString()
     org.junit.Assert.assertFalse(repo1.hasSavedLogin.value)
