@@ -1,0 +1,6 @@
+{
+  "name": "MikroTik Hotspot Manager",
+  "description": "إدارة متكاملة لشبكة الميكروتك والهوتسبوت، إضافة العملاء وتوليد الكروت ومراقبة الجلسات النشطة وحركة المرور.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">MikroTik Manager</string>
+    <string name="app_title_ar">مدير شبكة مايكروتك</string>
+    <string name="nav_dashboard">الرئيسية</string>
+    <string name="nav_users">عملاء الهوتسبوت</string>
+    <string name="nav_active">الجلسات النشطة</string>
+    <string name="nav_vouchers">توليد الكروت</string>
+    <string name="nav_router">التحكم بالراوتر</string>
+    <string name="nav_settings">الاتصال والإعدادات</string>
+</resources>
