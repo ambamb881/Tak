@@ -2,8 +2,6 @@ name: Android CI
 
 on:
   workflow_dispatch:
-  push:
-    branches: [fantastic-umbrella]
   pull_request:
     branches: [main]
 
